@@ -1,0 +1,9 @@
+body {
+    text-align:center
+}
+
+.profile-img {
+    width:35%;
+    height:35%;
+    border-radius:50px;
+}
